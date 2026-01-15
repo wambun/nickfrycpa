@@ -104,8 +104,8 @@ function HeroSection() {
           >
             <div className="relative w-full aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl">
               <Image
-                src="/images/hero-accountant.jpg"
-                alt="Fry & Associates Professional Accounting"
+                src="/images/hero-accounting.jpg"
+                alt="Expert Accounting, Tax & Financial Planning Services"
                 fill
                 className="object-cover"
                 priority
