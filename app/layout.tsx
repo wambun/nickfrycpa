@@ -117,9 +117,9 @@ export default function RootLayout({
         <link
           rel="mask-icon"
           href="/static/favicons/safari-pinned-tab.svg"
-          color="#0d7377"
+          color="#1e40af"
         />
-        <meta name="msapplication-TileColor" content="#0d7377" />
+        <meta name="msapplication-TileColor" content="#1e40af" />
         <meta
           name="theme-color"
           media="(prefers-color-scheme: light)"

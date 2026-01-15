@@ -1,67 +1,37 @@
 {
-  "name": "Your App",
-  "short_name": "Your App",
-  "description": "Your app description",
+  "name": "Fry & Associates, CPAs, Inc.",
+  "short_name": "Fry CPAs",
+  "description": "Accounting, Tax & Financial Planning Services",
   "dir": "auto",
   "lang": "en-US",
   "display": "standalone",
   "orientation": "any",
   "scope": "/",
   "start_url": "/?homescreen=1",
-  "background_color": "#fff",
-  "theme_color": "#fff",
+  "background_color": "#F5F3EF",
+  "theme_color": "#1e40af",
   "icons": [
     {
-      "src": "/static/favicons/android-chrome-36x36.png",
-      "sizes": "36x36",
+      "src": "/static/favicons/favicon-16x16.png",
+      "sizes": "16x16",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/static/favicons/android-chrome-48x48.png",
-      "sizes": "48x48",
+      "src": "/static/favicons/favicon-32x32.png",
+      "sizes": "32x32",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/static/favicons/android-chrome-72x72.png",
-      "sizes": "72x72",
+      "src": "/static/favicons/apple-touch-icon.png",
+      "sizes": "180x180",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/static/favicons/android-chrome-96x96.png",
-      "sizes": "96x96",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "/static/favicons/android-chrome-144x144.png",
-      "sizes": "144x144",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "/static/favicons/android-chrome-192x192.png",
+      "src": "/icon-192.png",
       "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "/static/favicons/android-chrome-256x256.png",
-      "sizes": "256x256",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "/static/favicons/android-chrome-384x384.png",
-      "sizes": "384x384",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "/static/favicons/android-chrome-512x512.png",
-      "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     }

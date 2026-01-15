@@ -614,9 +614,8 @@ function CTASection() {
               </Button>
               <Button
                 asChild
-                variant="outline"
                 size="lg"
-                className="border-white text-white hover:bg-white/10 rounded-full"
+                className="bg-secondary-500 text-white hover:bg-secondary-600 rounded-full px-8 shadow-lg border-2 border-secondary-400"
               >
                 <Link href={`tel:${siteData.contact.phone}`}>
                   <Phone className="mr-2 h-4 w-4" />

@@ -49,9 +49,12 @@ export const navigation = {
       name: 'Services',
       href: '/services',
       children: [
-        { name: 'Business Services', href: '/services/business' },
+        { name: 'Bookkeeping & Payroll', href: '/services/bookkeeping-payroll' },
         { name: 'Tax Services', href: '/services/tax' },
         { name: 'Financial Planning', href: '/services/financial-planning' },
+        { name: 'Virtual CFO', href: '/services/virtual-cfo' },
+        { name: 'Business Formation', href: '/services/business-formation' },
+        { name: 'S-Corp Bootcamp', href: '/services/scorp-bootcamp' },
       ]
     },
     { name: 'Contact', href: '/contact' },
@@ -63,9 +66,12 @@ export const navigation = {
       { name: 'Contact', href: '/contact' },
     ],
     services: [
-      { name: 'Business Services', href: '/services/business' },
+      { name: 'Bookkeeping & Payroll', href: '/services/bookkeeping-payroll' },
       { name: 'Tax Services', href: '/services/tax' },
       { name: 'Financial Planning', href: '/services/financial-planning' },
+      { name: 'Virtual CFO', href: '/services/virtual-cfo' },
+      { name: 'Business Formation', href: '/services/business-formation' },
+      { name: 'S-Corp Bootcamp', href: '/services/scorp-bootcamp' },
     ],
   },
 };
