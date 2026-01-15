@@ -53,6 +53,8 @@ module.exports = {
           900: customColors.secondary.darker,
         },
         accent: {
+          DEFAULT: 'hsl(var(--accent))',
+          foreground: 'hsl(var(--accent-foreground))',
           50: '#ecfeff', // Cyan-50
           100: '#cffafe', // Cyan-100
           200: customColors.accent?.lighter || '#a5f3fc',
@@ -74,10 +76,6 @@ module.exports = {
         muted: {
           DEFAULT: 'hsl(var(--muted))',
           foreground: 'hsl(var(--muted-foreground))',
-        },
-        accent: {
-          DEFAULT: 'hsl(var(--accent))',
-          foreground: 'hsl(var(--accent-foreground))',
         },
         popover: {
           DEFAULT: 'hsl(var(--popover))',
